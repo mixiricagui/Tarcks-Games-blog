@@ -1,0 +1,154 @@
+:root {
+    --main-color: #111511;
+    --paines-color: #1A201A;
+    --textoPrin-color: #F0F1E8;
+    --texSecundario-color: #ADB4A8;
+    --butooes-color: #C0EE77;
+    --border: 0.1rem solid #343B30;
+    font-size: 10px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    outline: none;
+    border: 0;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: 0.2s linear;
+    font-family: "Oswald", sans-serif;
+}
+
+body {
+    background-color: var(--main-color);
+}
+
+section {
+    padding: 3rem 2rem;
+    margin: 0 auto;
+    max-width: 1000px;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    border-bottom: var(--border);
+    background-color: var(--main-color);
+
+    section {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-top: 1.5rem;
+        padding-bottom: 1.5rem;
+    }
+
+    .logo img {
+        height: 80px;
+    }
+
+    .navbar a {
+        margin: 0 1rem;
+        font-size: 1.8rem;
+        color: var(--textoPrin-color);
+    }
+
+    .navbar a:hover {
+        color: var(--texSecundario-color);
+        border-bottom: 0.2rem solid #343B30;
+        padding-bottom: 0.5;
+        font-size: 2rem;
+    }
+
+    .icons img {
+        margin: 1rem;
+        cursor: pointer;
+    }
+
+    .icons img:hover {
+        height: 35px;
+        width: 35px;
+    }
+}
+
+.contait {
+    max-width: 60rem;
+
+    h3 {
+        color: var(--textoPrin-color);
+        font-size: 5rem;
+
+
+        span {
+            color: var(--butooes-color);
+        }
+    }
+
+    p {
+        color: var(--texSecundario-color);
+        font-size: 1.8rem;
+        font-weight: 300;
+        line-height: 1.8;
+        padding: 1rem 0;
+    }
+}
+
+.HomeConteiner section {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.about {
+
+    h2 {
+        font-size: 5rem;
+        color: var(--textoPrin-color);
+        margin-bottom: 3rem;
+
+        span {
+            color: var(--butooes-color);
+        }
+    }
+
+
+    .row {
+        display: flex;
+        align-items: center;
+        background-color: var(--paines-color);
+        gap: 1.2rem;
+
+
+        img {
+            height: 60vh;
+        }
+
+        .contait {
+            padding: 2rem;
+
+            h3 {
+                font-size: 3rem;
+                color: var(--textoPrin-color);
+            }
+
+            p {
+                font-size: 1.6rem;
+                color: var(--texSecundario-color);
+                padding: 1rem 0;
+                line-height: 1.8;
+            }
+        }
+    }
+}
+
+.btn {
+    background-color: var(--butooes-color);
+    color: black;
+    padding: 1rem 3rem;
+    font-size: 1.7rem;
+    cursor: pointer;
+    margin-top: 1rem;
+}
