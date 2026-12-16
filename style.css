@@ -104,17 +104,6 @@ section {
 
 .about {
 
-    h2 {
-        font-size: 5rem;
-        color: var(--textoPrin-color);
-        margin-bottom: 3rem;
-
-        span {
-            color: var(--butooes-color);
-        }
-    }
-
-
     .row {
         display: flex;
         align-items: center;
@@ -144,11 +133,76 @@ section {
     }
 }
 
+h2 {
+    font-size: 4rem;
+    color: var(--textoPrin-color);
+    margin-bottom: 3rem;
+
+    span {
+        color: var(--butooes-color);
+    }
+}
+
+
 .btn {
     background-color: var(--butooes-color);
     color: black;
     padding: 1rem 3rem;
+    border-top: 1rem;
     font-size: 1.7rem;
     cursor: pointer;
-    margin-top: 1rem;
+}
+
+.btn:hover {
+    letter-spacing: 0.1rem;
+}
+
+.boxConteiner {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 1.5rem;
+    cursor: pointer;
+
+    .cards {
+        text-align: center;
+        border: var(--border);
+        padding: 5rem;
+
+        img {
+            height: 12rem;
+        }
+
+        h3 {
+            color: var(--textoPrin-color);
+            font-size: 2rem;
+            padding: 1rem 0;
+
+            span {
+                color: var(--butooes-color);
+            }
+
+        }
+    }
+
+    .cards:hover {
+        background-color: var(--paines-color);
+    }
+}
+
+.infos {
+    background-color: var(--paines-color);
+    gap: 2rem;
+
+    h3 {
+        color: var(--textoPrin-color);
+        font-size: 2rem;
+        padding: 1.4rem 0;
+    }
+
+    div a {
+        display: flex;
+        text-align: center;
+        color: var(--texSecundario-color);
+        font-size: 1.2rem;
+    }
 }
